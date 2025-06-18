@@ -1,4 +1,4 @@
->                                     BIENVENIDOS A LA GESTION DE ASISTENCIA DE PROFESORES    
+                                             BIENVENIDOS A LA GESTION DE ASISTENCIA DE PROFESORES    
 
 
 
@@ -7,8 +7,6 @@ Este repositorio contiene lo que es el codigo y todo tipo de información sobre 
 LINK DE INFORMACIÓN SOBRE LA TESINA:
 
 https://drive.google.com/drive/folders/16oJ7I1tWa5wuJzO5dY0gG_b-UqCUgd3Y
-
-
 
 ----- EQUIPO DE TRABAJO ------
 
