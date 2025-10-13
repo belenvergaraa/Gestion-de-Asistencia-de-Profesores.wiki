@@ -15,5 +15,4 @@ https://drive.google.com/drive/folders/16oJ7I1tWa5wuJzO5dY0gG_b-UqCUgd3Y
 * Belen Vergara    -- Analisis , Diseño y Programación.
 * Huilen Ceballos  -- Analisis , Diseño y Programacion.
 
-Planilla de Test case con pruebas realizadas : 
-https://docs.google.com/spreadsheets/d/1VeM2ol-HQqf-wdZQY1nCoCHPxwfmWH2MSk4uvAerzhI/edit?gid=406758583#gid=406758583
+
