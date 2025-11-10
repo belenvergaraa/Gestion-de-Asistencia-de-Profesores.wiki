@@ -4,7 +4,7 @@
 
 Este repositorio contiene lo que es el codigo y todo tipo de información sobre la Gestion de Asistencias de profesores diseñada para la visualización.
 
-LINK DE INFORMACIÓN SOBRE LA TESINA:
+LINK DE INFORMACIÓN/DRIVE SOBRE LA TESINA:
 
 https://drive.google.com/drive/folders/1Nk9rSbc2NYkuCfekIkBgZWrU7sD2GRGt
 
